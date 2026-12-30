@@ -1,3 +1,11 @@
+/*
+* file:    server.h
+* author: Nada Ehab
+*
+* Created on August 19, 2023
+ */
+
+
 #ifndef  SERVER_H_INCLUDED
 #define SERVER_H_INCLUDED
 #include "type.h"
