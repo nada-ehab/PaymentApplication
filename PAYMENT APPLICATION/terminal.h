@@ -1,3 +1,10 @@
+/*
+* file:    terminal.h
+* author: Nada Ehab
+*
+* Created on August 19, 2023
+ */
+
 #ifndef TERMINAL_H_INCLUDED
 #define TERMINAL_H_INCLUDED
 #include "type.h"
