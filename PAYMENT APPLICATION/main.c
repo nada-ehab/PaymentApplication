@@ -1,3 +1,11 @@
+
+/*
+* file:    main.c
+* author:  Nada Ehab
+* Created on August 19, 2023
+ */
+
+
 #include <stdio.h>
 #include <stdlib.h>
 #include"card.h"
@@ -5,20 +13,24 @@
 #include "terminal.h"
 int main()
 {
-    //getCardHolderNameTest();
+   //printf("mm")
+   //getCardHolderNameTest();
    //getCardExpiryDateTest();
-  //getCardPANTest();
-
-    //getTransactionDateTest();
-    //isCardExpriedTest();
-    //getTransactionAmountTest();
-     //setMaxAmountTest();
+   //getCardPANTest();
+   /********************************/
+   //getTransactionDateTest();
+   //setMaxAmountTest();
+   //getTransactionAmountTest();
    //isBelowMaxAmountTest();
-
-
-    //isValidAccountTest();
-    //isBlockedAccountTest();
+   //isCardExpiredTest();
+   /*******************************/
+   //isValidAccountTest();
+   //isBlockedAccountTest();
    //isAmountAvailableTest();
-   recieveTransactionDataTest();
+   //saveTransactionTest();
+   //recieveTransactionDataTest();
+   //listSavedTransactionsTest();
+   /*******************************/
+   //appStart();
     return 0;
 }
