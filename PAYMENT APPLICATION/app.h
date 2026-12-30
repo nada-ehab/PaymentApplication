@@ -1,3 +1,11 @@
+/*
+* file:    app.h
+* author:  Nada Ehab
+*
+* Created on August 19, 2023
+ */
+
+
 #ifndef APP_H_INCLUDED
 #define APP_H_INCLUDED
 #include "type.h"
@@ -7,6 +15,7 @@
 
 
 void appStart(void);
+
 
 
 
