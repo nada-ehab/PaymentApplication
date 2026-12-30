@@ -1,3 +1,11 @@
+
+/*
+* file:    card.c
+* author:  Nada Ehab
+* Created on August 19, 2023
+ */
+
+
 #include <stdio.h>
 #include <stdlib.h>
 #include "type.h"
