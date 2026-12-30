@@ -1,36 +1,57 @@
-payment-application
-This Payment Application is a comprehensive project developed to handle various payment processing functions. It is structured into several modules, each responsible for specific functionalities:
+# Payment Application
 
-Project Structure
-Application Module
+This Payment Application is a comprehensive project developed to handle various payment processing functions. It is structured into several modules, each responsible for specific functionalities.
 
-app.c and app.h
-Manages the overall application logic. Card Module
+## Project Structure
 
-card.c and card.h
-Handles card-related operations such as capturing cardholder name, card expiration date, and card PAN (Primary Account Number). Terminal Module
+### Application Module
 
-terminal.c and terminal.h
-Manages terminal operations, including transaction date, transaction amount, and maximum allowable amount. Server Module
+#### `app.c` and `app.h`
+Manages the overall application logic.
 
-server.c and server.h
+### Card Module
+
+#### `card.c` and `card.h`
+Handles card-related operations such as capturing the cardholder name, card expiration date, and card PAN (Primary Account Number).
+
+### Terminal Module
+
+#### `terminal.c` and `terminal.h`
+Manages terminal operations, including transaction date, transaction amount, and maximum allowable amount.
+
+### Server Module
+
+#### `server.c` and `server.h`
 Manages server-side operations, including transaction validation, account verification, and balance checking.
 
-Key Features
-Card Module
-Functions to get cardholder name, card expiry date, and card PAN. Error handling for invalid input data.
+## Key Features
 
-Terminal Module
-Functions to get transaction date and amount. Functions to check if the card is expired and if the transaction amount is within limits.
+### Card Module
+- Functions to get cardholder name, card expiry date, and card PAN.
+- Error handling for invalid input data.
 
-Server Module
-Functions to receive transaction data, validate accounts, and check for sufficient funds.
+### Terminal Module
+- Functions to get transaction date and amount.
+- Functions to check if the card is expired and if the transaction amount is within limits.
 
-Testing
-Each module includes comprehensive test functions to validate various scenarios, including happy paths and edge cases. Test results are printed to the console for verification.
+### Server Module
+- Functions to receive transaction data.
+- Account validation.
+- Balance checking to ensure sufficient funds.
 
-How to Use
-Clone the repository. Open the project in Microsoft Visual Studio. Follow the folder structure specified in the project documentation. Implement and test each module as per the provided specifications.
+## Testing
 
-Contributions
+Each module includes comprehensive test functions to validate various scenarios, including happy paths and edge cases.
+
+Test results are printed to the console for verification.
+
+## How to Use
+
+1. Clone the repository.
+2. Open the project in Microsoft Visual Studio.
+3. Follow the folder structure specified in the project documentation.
+4. Implement and test each module as per the provided specifications.
+
+## Contributions
+
 Feel free to contribute to this project by forking the repository, making changes, and submitting a pull request.
