@@ -1,3 +1,9 @@
+/*
+* file:    type.h
+* author: Nada Ehab
+*
+* Created on August 19, 2023
+ */
 
 #ifndef TYPE_H_INCLUDED
 #define TYPE_H_INCLUDED
